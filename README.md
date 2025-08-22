@@ -1,8 +1,8 @@
 ### 👋 Magandang Buhay! I'm Shane Peñamante
 
-    🎓 Currently 4th year BSIT Student at Laguna State Polytechnic University| UI/UX Design Enthusiast  
-    🖌️ Passionate about creating clean, user-centered digital experiences  
-    💡 Exploring how good design meets functional code
+    🎓 Currently 4th year BSIT Student at Laguna State Polytechnic University| UI/UX Design Enthusiast.  
+    🖌️ Passionate about creating clean, user-centered digital experiences.  
+    💡 Exploring how good design meets functional code.
 
  🎯 **Goal:** To master the art of intuitive design and contribute to creating seamless digital experiences that make a difference.
 
